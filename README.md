@@ -56,3 +56,11 @@ https://raw.githubusercontent.com/plavuskin/personal-media/main/epg/guide.xml
 | <img src="icons/player/subtitles.svg" width="32"> | `icons/player/subtitles.svg` |
 | <img src="icons/player/epg.svg" width="32"> | `icons/player/epg.svg` |
 | <img src="icons/player/favorite.svg" width="32"> | `icons/player/favorite.svg` |
+
+## Nuvio
+
+Štítky CZ a SK zvuku (Nastavenia → Vzhľad → Rozloženie → Streamy → Fusion URL):
+
+```
+https://raw.githubusercontent.com/plavuskin/personal-media/main/nuvio/badges-cz-sk.json
+```

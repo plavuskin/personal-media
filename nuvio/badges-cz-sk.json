@@ -1,0 +1,46 @@
+{
+  "filters": [
+    {
+      "id": "hl-cz",
+      "groupId": "lang-cz",
+      "name": "CZ",
+      "pattern": "(?:🇨🇿|\\bC[SZ])\\s*[0-9]\\.[0-9]",
+      "imageURL": "",
+      "isEnabled": true,
+      "tagColor": "#FF15803D",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFFFF",
+      "type": "filter",
+      "borderColor": "#FFFFFFFF"
+    },
+    {
+      "id": "hl-sk",
+      "groupId": "lang-sk",
+      "name": "SK",
+      "pattern": "(?:🇸🇰|\\bSK)\\s*[0-9]\\.[0-9]",
+      "imageURL": "",
+      "isEnabled": true,
+      "tagColor": "#FF1D4ED8",
+      "tagStyle": "filled and bordered",
+      "textColor": "#FFFFFFFF",
+      "type": "filter",
+      "borderColor": "#FFFFFFFF"
+    }
+  ],
+  "groups": [
+    {
+      "id": "lang-cz",
+      "name": "CZ",
+      "color": "#FF15803D",
+      "borderColor": "#FFFFFFFF",
+      "isExpanded": false
+    },
+    {
+      "id": "lang-sk",
+      "name": "SK",
+      "color": "#FF1D4ED8",
+      "borderColor": "#FFFFFFFF",
+      "isExpanded": false
+    }
+  ]
+}
