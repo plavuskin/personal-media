@@ -1,0 +1,244 @@
+{
+ "filters": [
+  {
+   "id": "mx-0",
+   "groupId": "g-res",
+   "name": "4K",
+   "pattern": "(?i)\\b(4k|2160p|uhd)\\b",
+   "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-4k.svg",
+   "isEnabled": true,
+   "tagColor": "#00000000",
+   "tagStyle": "bordered",
+   "textColor": "#FFFFFFFF",
+   "type": "filter",
+   "borderColor": "#FFFFFFFF"
+  },
+  {
+   "id": "mx-1",
+   "groupId": "g-res",
+   "name": "1080p",
+   "pattern": "(?i)\\b1080[pi]\\b",
+   "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-1080p.svg",
+   "isEnabled": true,
+   "tagColor": "#00000000",
+   "tagStyle": "bordered",
+   "textColor": "#FFFFFFFF",
+   "type": "filter",
+   "borderColor": "#FFFFFFFF"
+  },
+  {
+   "id": "mx-2",
+   "groupId": "g-res",
+   "name": "720p",
+   "pattern": "(?i)\\b720p\\b",
+   "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-720p.svg",
+   "isEnabled": true,
+   "tagColor": "#00000000",
+   "tagStyle": "bordered",
+   "textColor": "#FFFFFFFF",
+   "type": "filter",
+   "borderColor": "#FFFFFFFF"
+  },
+  {
+   "id": "mx-3",
+   "groupId": "g-src",
+   "name": "CAM",
+   "pattern": "(?i)\\b(cam|camrip|hdcam|telesync|hdts)\\b",
+   "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-CAM.svg",
+   "isEnabled": true,
+   "tagColor": "#00000000",
+   "tagStyle": "bordered",
+   "textColor": "#FFFFFFFF",
+   "type": "filter",
+   "borderColor": "#FFFFFFFF"
+  },
+  {
+   "id": "mx-4",
+   "groupId": "g-src",
+   "name": "Remux",
+   "pattern": "(?i)\\bremux\\b",
+   "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-remux.svg",
+   "isEnabled": true,
+   "tagColor": "#00000000",
+   "tagStyle": "bordered",
+   "textColor": "#FFFFFFFF",
+   "type": "filter",
+   "borderColor": "#FFFFFFFF"
+  },
+  {
+   "id": "mx-5",
+   "groupId": "g-dv",
+   "name": "DV",
+   "pattern": "\\bDV\\b|(?i:dolby[ ._-]?vision)",
+   "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-DV.svg",
+   "isEnabled": true,
+   "tagColor": "#00000000",
+   "tagStyle": "bordered",
+   "textColor": "#FFFFFFFF",
+   "type": "filter",
+   "borderColor": "#FFFFFFFF"
+  },
+  {
+   "id": "mx-6",
+   "groupId": "g-hdr",
+   "name": "HDR10+",
+   "pattern": "(?i)\\bhdr10(\\+|plus)",
+   "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-HDR10Plus.svg",
+   "isEnabled": true,
+   "tagColor": "#00000000",
+   "tagStyle": "bordered",
+   "textColor": "#FFFFFFFF",
+   "type": "filter",
+   "borderColor": "#FFFFFFFF"
+  },
+  {
+   "id": "mx-7",
+   "groupId": "g-hdr",
+   "name": "HDR10",
+   "pattern": "(?i)\\bhdr10\\b",
+   "imageURL": "",
+   "isEnabled": true,
+   "tagColor": "#FF334155",
+   "tagStyle": "filled and bordered",
+   "textColor": "#FFFFFFFF",
+   "type": "filter",
+   "borderColor": "#FFFFFFFF"
+  },
+  {
+   "id": "mx-8",
+   "groupId": "g-hdr",
+   "name": "HDR",
+   "pattern": "(?i)\\bhdr\\b",
+   "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-HDR.svg",
+   "isEnabled": true,
+   "tagColor": "#00000000",
+   "tagStyle": "bordered",
+   "textColor": "#FFFFFFFF",
+   "type": "filter",
+   "borderColor": "#FFFFFFFF"
+  },
+  {
+   "id": "mx-9",
+   "groupId": "g-atmos",
+   "name": "Atmos",
+   "pattern": "(?i)\\batmos\\b",
+   "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-Atmos.svg",
+   "isEnabled": true,
+   "tagColor": "#00000000",
+   "tagStyle": "bordered",
+   "textColor": "#FFFFFFFF",
+   "type": "filter",
+   "borderColor": "#FFFFFFFF"
+  },
+  {
+   "id": "mx-10",
+   "groupId": "g-ch",
+   "name": "7.1",
+   "pattern": "(?<![0-9.])7\\.1(?![0-9])",
+   "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-71.svg",
+   "isEnabled": true,
+   "tagColor": "#00000000",
+   "tagStyle": "bordered",
+   "textColor": "#FFFFFFFF",
+   "type": "filter",
+   "borderColor": "#FFFFFFFF"
+  },
+  {
+   "id": "mx-11",
+   "groupId": "g-ch",
+   "name": "5.1",
+   "pattern": "(?<![0-9.])5\\.1(?![0-9])",
+   "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-51.svg",
+   "isEnabled": true,
+   "tagColor": "#00000000",
+   "tagStyle": "bordered",
+   "textColor": "#FFFFFFFF",
+   "type": "filter",
+   "borderColor": "#FFFFFFFF"
+  },
+  {
+   "id": "mx-12",
+   "groupId": "g-cz",
+   "name": "CZ",
+   "pattern": "(?:🇨🇿|\\bC[SZ])\\s*[0-9]\\.[0-9]",
+   "imageURL": "",
+   "isEnabled": true,
+   "tagColor": "#FF15803D",
+   "tagStyle": "filled and bordered",
+   "textColor": "#FFFFFFFF",
+   "type": "filter",
+   "borderColor": "#FFFFFFFF"
+  },
+  {
+   "id": "mx-13",
+   "groupId": "g-sk",
+   "name": "SK",
+   "pattern": "(?:🇸🇰|\\bSK)\\s*[0-9]\\.[0-9]",
+   "imageURL": "",
+   "isEnabled": true,
+   "tagColor": "#FF1D4ED8",
+   "tagStyle": "filled and bordered",
+   "textColor": "#FFFFFFFF",
+   "type": "filter",
+   "borderColor": "#FFFFFFFF"
+  }
+ ],
+ "groups": [
+  {
+   "id": "g-res",
+   "name": "RES",
+   "color": "#FF334155",
+   "borderColor": "#FFFFFFFF",
+   "isExpanded": false
+  },
+  {
+   "id": "g-src",
+   "name": "SRC",
+   "color": "#FF334155",
+   "borderColor": "#FFFFFFFF",
+   "isExpanded": false
+  },
+  {
+   "id": "g-dv",
+   "name": "DV",
+   "color": "#FF334155",
+   "borderColor": "#FFFFFFFF",
+   "isExpanded": false
+  },
+  {
+   "id": "g-hdr",
+   "name": "HDR",
+   "color": "#FF334155",
+   "borderColor": "#FFFFFFFF",
+   "isExpanded": false
+  },
+  {
+   "id": "g-atmos",
+   "name": "ATMOS",
+   "color": "#FF334155",
+   "borderColor": "#FFFFFFFF",
+   "isExpanded": false
+  },
+  {
+   "id": "g-ch",
+   "name": "CH",
+   "color": "#FF334155",
+   "borderColor": "#FFFFFFFF",
+   "isExpanded": false
+  },
+  {
+   "id": "g-cz",
+   "name": "CZ",
+   "color": "#FF334155",
+   "borderColor": "#FFFFFFFF",
+   "isExpanded": false
+  },
+  {
+   "id": "g-sk",
+   "name": "SK",
+   "color": "#FF334155",
+   "borderColor": "#FFFFFFFF",
+   "isExpanded": false
+  }
+ ]
+}

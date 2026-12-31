@@ -59,8 +59,8 @@ https://raw.githubusercontent.com/plavuskin/personal-media/main/epg/guide.xml
 
 ## Nuvio
 
-Štítky CZ a SK zvuku (Nastavenia → Vzhľad → Rozloženie → Streamy → Fusion URL):
+Štítky kvality a CZ/SK zvuku, ikonky odkazované zo sweatycab/nuvio-minimalist-badges (Nastavenia → Vzhľad → Rozloženie → Streamy → Fusion URL):
 
 ```
-https://raw.githubusercontent.com/plavuskin/personal-media/main/nuvio/badges-cz-sk.json
+https://raw.githubusercontent.com/plavuskin/personal-media/main/nuvio/badges.json
 ```
